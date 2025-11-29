@@ -1,0 +1,35 @@
+name: manajer_keuangan_mahasiswa
+description: Aplikasi tracking keuangan untuk mahasiswa
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Database
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  
+  # OCR & Image
+  google_mlkit_text_recognition: ^0.11.0
+  image_picker: ^1.0.4
+  
+  # UI & Charts
+  fl_chart: ^0.68.0
+  intl: ^0.19.0
+  
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
